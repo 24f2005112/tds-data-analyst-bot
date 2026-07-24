@@ -1,0 +1,12 @@
+{
+  "name": "tds-data-analyst-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0"
+  }
+}
